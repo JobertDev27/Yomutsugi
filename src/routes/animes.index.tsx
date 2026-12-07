@@ -29,7 +29,7 @@ function Animes():React.ReactNode {
     return (
 	<>
 	<Header />
-	<main className="grid lg:grid-cols-8 md:grid-cols-4 grid-cols-2 gap-3">
+	<main className="grid lg:grid-cols-6 md:grid-cols-4 grid-cols-2 gap-3">
 	{shows.map((s, key) => <ShowCard show={s} key={key} />)}	    
 	</main>	
 	</>
