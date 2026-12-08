@@ -98,7 +98,6 @@ function RouteComponent() {
 	:
 	<button onClick={() => addToLib()} className='bg-prim-text text-bg! max-w-fit rounded-2xl px-5 py-1 my-2! cursor-pointer'>Add To Library</button>
 	}
-	<p>{anime.ep}</p>
 	<h2 className='font-bold text-lg'>Synopsis</h2>
 	<p
 	ref={textRef}
@@ -114,6 +113,7 @@ function RouteComponent() {
 	)}
 	<h2 className='font-bold'>More Information</h2>
 	<p> <span className='font-bold'>Status:</span> {anime.status}</p>
+	<p> <span className='font-bold'>Episodes:</span> {anime.ep}</p>
 	<p> <span className='font-bold'>Aired:</span> {anime.aired}</p>
 	<p> <span className='font-bold'>Show Rating:</span> {anime.rating}</p>
 	<p> <span className='font-bold'>Duration:</span> {anime.duration}</p>
